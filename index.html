@@ -1,141 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
+  <head>
+    <title>aklsh@firefox &gt; newtab</title>
 
-    <head>
-        <title>aklsh@firefox &gt; newtab</title>
+    <style>
+      html {
+        align-items: center;
+        background-color: #353535;
+        color: #ededed;
+        display: flex;
+        flex-direction: column;
+        font-family:
+          Fira Code,
+          monospace;
+        height: 100%;
+        justify-content: center;
+        font-size: calc(10px + 0.6vw);
+      }
 
-        <style>
-            html {
-                align-items: center;
-                background-color: #353535;
-                color: #EDEDED;
-                display: flex;
-                flex-direction: column;
-                font-family: Fira Code, monospace;
-                height: 100%;
-                justify-content: center;
-                font-size: calc(10px + 0.6vw);
-            }
+      body {
+        background-color: #2d2d2d;
+        color: #ededed;
+        line-height: 1.2em;
+        height: 65%;
+        width: 80%;
+        padding: 2em;
+      }
 
-            body {
-                background-color: #2D2D2D;
-                color: #EDEDED;
-                line-height: 1.2em;
-                height: 65%;
-                width: 80%;
-                padding: 2em;
-            }
+      p {
+        margin: 0;
+      }
 
-            p {
-                margin: 0;
-            }
+      p span {
+        color: #3584e4;
+        cursor: default;
+      }
 
-            p span {
-                color: #3584E4;
-                cursor: default;
-            }
+      a {
+        color: inherit;
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
 
-            a {
-                color: inherit;
-                text-decoration: none;
-                transition: color 0.2s ease;
-            }
+      a:focus,
+      a:hover {
+        text-decoration: underline;
+      }
 
-            a:focus,
-            a:hover {
-                text-decoration: underline;
-            }
+      ul {
+        list-style: none;
+        margin: 1px;
+        padding: 1px;
+        cursor: default;
+        font-size: 90%;
+      }
 
-            ul {
-                list-style: none;
-                margin: 1px;
-                padding: 1px;
-                cursor: default;
-                font-size: 90%;
-            }
+      nav {
+        display: grid;
+        grid-template-columns: auto auto auto auto auto auto;
+        padding: 1.5em 0em;
+      }
 
-            nav {
-                display: grid;
-                grid-template-columns: auto auto auto auto auto auto;
-                padding: 1.5em 0em;
-            }
+      li:first-child {
+        color: #919191;
+        font-weight: bold;
+        text-decoration: underline;
+      }
 
-            li:first-child {
-                color: #919191;
-                font-weight: bold;
-                text-decoration: underline;
-            }
+      li:last-child {
+        margin: 0 0 1em;
+      }
 
-            li:last-child {
-                margin: 0 0 1em;
-            }
+      input,
+      textarea {
+        background: transparent;
+        color: #3584e4;
+        width: 78%;
+        font:
+          95% Fira Code,
+          monospace;
+        outline: 10px;
+        border: 1px;
+        border-radius: 0px;
+        border-bottom: 1px solid #3584e4;
+      }
+      textarea:focus,
+      input:focus {
+        color: #ededed;
+        outline: 10px;
+        border: 1px;
+        width: 78%;
+        border-bottom: 1px solid #3584e4;
+      }
+    </style>
+  </head>
 
-            input,
-            textarea {
-                background: transparent;
-                color: #3584E4;
-                width: 78%;
-                font: 95% Fira Code, monospace;
-                outline: 10px;
-                border: 1px;
-                border-radius: 0px;
-                border-bottom: 1px solid #3584E4;
-            }
-            textarea:focus,
-            input:focus {
-                color: #EDEDED;
-                outline: 10px;
-                border: 1px;
-                width: 78%;
-                border-bottom: 1px solid #3584E4;
-            }
-        </style>
-    </head>
+  <body>
+    <p><span>web &gt;</span> ls --favourites</p>
+    <nav>
+      <ul>
+        <li>writing</li>
+        <li><a href="https://docs.google.com">gSuite</a></li>
+        <li><a href="https://typst.app">typst</a></li>
+        <li><a href="https://docs.craft.do/">craft</a></li>
+      </ul>
+      <ul>
+        <li>code</li>
+        <li><a href="https://github.com">github</a></li>
+        <li><a href="https://gitlab.com">gitlab</a></li>
+        <li><a href="https://tangled.org">tangled</a></li>
+        <li><a href="https://stackoverflow.com">stackoverflow</a></li>
+        <li><a href="https://chat.com">chatgpt</a></li>
+      </ul>
+      <ul>
+        <li>social/news</li>
+        <li><a href="https://app.tuta.com">inbox</a></li>
+        <li><a href="https://reddit.com">reddit</a></li>
+        <li><a href="https://twitter.com">twitter</a></li>
+        <li><a href="https://bsky.app">bluesky</a></li>
+        <li><a href="https://youtube.com">youtube</a></li>
+        <li><a href="https://phanpy.social">fedi</a></li>
+        <li><a href="https://linkedin.com">linkedin</a></li>
+        <li><a href="https://news.ycombinator.com">hackernews</a></li>
 
-    <body>
-        <p><span>web &gt;</span> ls --favourites</p>
-        <nav>
-            <ul>
-                <li>writing</li>
-                <li><a href="https://docs.google.com">gSuite</a></li>
-                <li><a href="https://typst.app">typst</a></li>
-                <li><a href="https://docs.craft.do/">craft</a></li>
-            </ul>
-            <ul>
-                <li>code</li>
-                <li><a href="https://github.com">github</a></li>
-                <li><a href="https://gitlab.com">gitlab</a></li>
-                <li><a href="https://stackoverflow.com">stackoverflow</a></li>
-                <li><a href="https://chat.deepseek.com">deepseek</a></li>
-            </ul>
-            <ul>
-                <li>social/news</li>
-                <li><a href="https://app.tuta.com">inbox</a></li>
-                <li><a href="https://reddit.com">reddit</a></li>
-                <li><a href="https://twitter.com">twitter</a></li>
-                <li><a href="https://phanpy.social">fedi</a></li>
-                <li><a href="https://linkedin.com">linkedin</a></li>
-                <li><a href="https://news.ycombinator.com">hackernews</a></li>
-            </ul>
-            <ul>
-                <li>infra</li>
-                <li><a href="https://dash.cloudflare.com">cloudflare</a></li>
-                <li><a href="https://cloud.digitalocean.com">digitalocean</a></li>
-                <li><a href="https://login.tailscale.com">tailscale</a></li>
-                <li><a href="https://beszel.aklsh.me">beszel</a></li>
-                <li><a href="https://logs.aklsh.me">logs</a></li>
-            </ul>
-            <ul>
-                <li>misc</li>
-                <li><a href="https://speed.cloudflare.com">speedtest</a></li>
-                <li><a href="https://protondb.com">protondb</a></li>
-                <li><a href="https://monkeytype.com/">monkeytype</a></li>
-            </ul>
-        </nav>
+      </ul>
+      <ul>
+        <li>infra</li>
+        <li><a href="https://dash.cloudflare.com">cloudflare</a></li>
+        <li><a href="https://cloud.digitalocean.com">digitalocean</a></li>
+        <li><a href="https://login.tailscale.com">tailscale</a></li>
+        <li><a href="https://beszel.aklsh.me">beszel</a></li>
+        <li><a href="https://logs.aklsh.me">logs</a></li>
+        <li><a href="https://traefik.aklsh.me">traefik</a></li>
+      </ul>
+      <ul>
+        <li>misc</li>
+        <li><a href="https://speed.cloudflare.com">speedtest</a></li>
+        <li><a href="https://protondb.com">protondb</a></li>
+        <li><a href="https://monkeytype.com/">monkeytype</a></li>
+      </ul>
+    </nav>
 
-        <form action="https://perplexity.ai/" class="searchform" method="get" name="searchform">
-            <p><span>web &gt; search &gt; </span><input class="form-control search" name="q" placeholder="query" type="text" autofocus></p>
-        </form>
-    </body>
-
+    <form
+      action="https://duckduckgo.com/"
+      class="searchform"
+      method="get"
+      name="searchform"
+    >
+      <p>
+        <span>web &gt; search &gt; </span
+        ><input
+          class="form-control search"
+          name="q"
+          placeholder="query"
+          type="text"
+          autofocus
+        />
+      </p>
+    </form>
+  </body>
 </html>
